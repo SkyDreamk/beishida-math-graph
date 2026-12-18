@@ -8,3 +8,12 @@
 
 - `questions-study.jsonl`：630 道 study/photo 题，按年级/章节归类。
 - `mindmap.html`：图谱思维导图，单元标题为锚点超链。
+
+## 思维导图
+
+![1年级思维导图](images/mindmap-grade1.svg)
+![2年级思维导图](images/mindmap-grade2.svg)
+![3年级思维导图](images/mindmap-grade3.svg)
+![4年级思维导图](images/mindmap-grade4.svg)
+![5年级思维导图](images/mindmap-grade5.svg)
+![6年级思维导图](images/mindmap-grade6.svg)
