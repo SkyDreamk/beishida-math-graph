@@ -3,15 +3,13 @@
   "source": "MATH_PREREQ_G1G3（2026-10-26）+ 2027春北师大四/五/六下重标草稿（已定稿）：135 点中 7 重标、6 标本册无（status=out_of_book_2027，旧章节保留作历史参照），复活 cnm_p234/cnm_p277（四下U4尺规作图，inScope=true，各 1 条 hard 边前置 cnm_p099）；名表 p105 重标为四下U2、p173 改名“分数加减法（通分）”；边 159 条；本册无不等于删除，去向待查上册新版。",
   "generated": "2026-12-08",
   "counts": {
-   "topicsTriggerable": 81,
-   "topicsTotal": 137,
-   "edges": 159,
-   "hard": 147,
-   "soft": 12
+   "topicsTotal": 215,
+   "edges": 192
   },
   "draft": true,
   "note_inScope": "inScope 是诊断可触发标志（79 个），不是“在书里”标志；“本册无”用 status=out_of_book_2027 单独标记，inScope 原值不动。",
-  "aligned": "2026-12-18 与最新版对齐：8 点按新版目录改年级/章节（倍的认识三上、数字编码四上、小数四点五上、确定位置两点六上）；观察物体保留五下（对方映射四下为旧版册）。"
+  "aligned": "2026-12-18 与最新版对齐：8 点按新版目录改年级/章节（倍的认识三上、数字编码四上、小数四点五上、确定位置两点六上）；观察物体保留五下（对方映射四下为旧版册）。",
+  "fill123": "2026-12-18 补 study 题引用的 45 个图谱外 topic 节点（名称取 cn-math-taxonomy topics.json，章节取题目落点），3 道 photo 题按内容挂点；35 道章节名与图谱落点不一致为旧版/新版册次差异，topic 本身正确，未改。"
  },
  "topics": [
   {
@@ -1201,6 +1199,321 @@
    "id": "bs_ch013",
    "name": "三年级上册数学期末总复习",
    "chapter": "三年级上册数学期末总复习",
+   "grade": 3,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p045",
+   "name": "寻找、测量、运用身体尺",
+   "chapter": "二年级下册 综合与实践 发现身体上的尺子",
+   "grade": 2,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p106",
+   "name": "除数是两位数的除法",
+   "chapter": "四年级上册 第6单元 除数是两位数的除法",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p122",
+   "name": "三角形的分类",
+   "chapter": "四年级下册 第2单元 认识三角形和四边形",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p123",
+   "name": "三角形的三边关系",
+   "chapter": "四年级下册 第2单元 认识三角形和四边形",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p124",
+   "name": "三角形的内角和",
+   "chapter": "四年级下册 第2单元 认识三角形和四边形",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p129",
+   "name": "平均数",
+   "chapter": "四年级下册 第6单元 数据的表示和分析",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p130",
+   "name": "复式条形统计图",
+   "chapter": "四年级上册 第7单元 条形统计图",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p131",
+   "name": "鸡兔同笼",
+   "chapter": "四年级下册 第9单元 数学广角——鸡兔同笼",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p137",
+   "name": "除数是整数的小数除法",
+   "chapter": "五年级上册 第3单元 小数除法",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p138",
+   "name": "一个数除以小数",
+   "chapter": "五年级上册 第3单元 小数除法",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p140",
+   "name": "可能性",
+   "chapter": "五年级上册 第8单元 可能性",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p141",
+   "name": "可能性的大小",
+   "chapter": "五年级上册 第8单元 可能性",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p142",
+   "name": "用字母表示数",
+   "chapter": "五年级上册 第4单元 用字母表示（一）",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p143",
+   "name": "方程的意义",
+   "chapter": "四年级下册 第5单元 认识方程",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p144",
+   "name": "等式的性质",
+   "chapter": "四年级下册 第5单元 认识方程",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p146",
+   "name": "列方程解决实际问题",
+   "chapter": "五年级下册 第7单元 用方程解决问题",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p154",
+   "name": "2和5的倍数的特征",
+   "chapter": "五年级上册 第7单元 倍数与因数",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p155",
+   "name": "3的倍数的特征",
+   "chapter": "五年级上册 第7单元 倍数与因数",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p156",
+   "name": "奇数和偶数",
+   "chapter": "五年级上册 第7单元 倍数与因数",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p157",
+   "name": "质数和合数",
+   "chapter": "五年级上册 第7单元 倍数与因数",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p164",
+   "name": "容积",
+   "chapter": "五年级下册 第4单元 长方体（二）",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p166",
+   "name": "真分数和假分数",
+   "chapter": "五年级下册 第4单元 分数的意义和性质",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p167",
+   "name": "分数的基本性质",
+   "chapter": "五年级下册 第4单元 分数的意义和性质",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p175",
+   "name": "折线统计图",
+   "chapter": "五年级下册 第8单元 数据的表示和分析",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p176",
+   "name": "找次品",
+   "chapter": "五年级下册 第8单元 数学广角——找次品",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p235",
+   "name": "寻找宝藏",
+   "chapter": "五年级下册 第6单元 确定位置",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p238",
+   "name": "图形的运动",
+   "chapter": "五年级上册 第6单元 图形的位置与运动（一）",
+   "grade": 5,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p239",
+   "name": "有趣的密铺",
+   "chapter": "四年级下册 综合与实践 密铺",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p251",
+   "name": "5、4、3、2加几",
+   "chapter": "一年级上册 第5单元 20以内的进位加法",
+   "grade": 1,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p252",
+   "name": "逆向用加法解决问题",
+   "chapter": "一年级上册 第5单元 20以内的进位加法",
+   "grade": 1,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p253",
+   "name": "用加减法解决问题",
+   "chapter": "一年级上册 第2单元 6～10的认识和加、减法",
+   "grade": 1,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p254",
+   "name": "拼一拼",
+   "chapter": "一年级上册 第3单元 认识立体图形",
+   "grade": 1,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p255",
+   "name": "七巧板",
+   "chapter": "一年级下册 第1单元 认识平面图形",
+   "grade": 1,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p256",
+   "name": "解决含有多余信息的问题",
+   "chapter": "一年级下册 第2单元 20以内的退位减法",
+   "grade": 1,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p260",
+   "name": "买卖我做主",
+   "chapter": "一年级下册 综合与实践 欢乐购物街",
+   "grade": 1,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p272",
+   "name": "连环画分享会",
+   "chapter": "二年级下册 综合与实践 数学连环画",
+   "grade": 2,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p273",
+   "name": "我的时间小书",
+   "chapter": "二年级下册 综合与实践 时间在哪里",
+   "grade": 2,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p274",
+   "name": "根据直观图猜测积木形状",
+   "chapter": "三年级上册 第1单元 观察物体",
+   "grade": 3,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p276",
+   "name": "乘法估算",
+   "chapter": "三年级上册 第4单元 多位数乘一位数",
+   "grade": 3,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p279",
+   "name": "估测距离",
+   "chapter": "三年级上册 第3单元 毫米、分米和千米",
+   "grade": 3,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p280",
+   "name": "编制学号",
+   "chapter": "三年级上册 综合与实践 数字编码",
+   "grade": 3,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p281",
+   "name": "剪纸",
+   "chapter": "三年级下册 第1单元 生活中的运动现象",
+   "grade": 3,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p283",
+   "name": "拼图游戏",
+   "chapter": "三年级下册 第3单元 长方形和正方形",
+   "grade": 3,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p284",
+   "name": "小数的大小比较",
+   "chapter": "三年级下册 第6单元 小数的初步认识",
+   "grade": 3,
+   "inScope": false
+  },
+  {
+   "id": "cnm_p285",
+   "name": "年历设计师",
+   "chapter": "三年级下册 综合与实践 年、月、日的秘密",
    "grade": 3,
    "inScope": false
   }
