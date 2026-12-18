@@ -1112,6 +1112,97 @@
    "chapter": "六年级下册 综合与实践 数学好玩",
    "grade": 6,
    "inScope": false
+  },
+  {
+   "id": "bs_ch001",
+   "name": "认识更大的数",
+   "chapter": "四年级上册 第1单元 认识更大的数",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch002",
+   "name": "运算律",
+   "chapter": "四年级上册 第5单元 运算律",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch003",
+   "name": "数学好玩（四上）",
+   "chapter": "四年级上册 综合与实践 数学好玩",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch004",
+   "name": "百分数的认识与应用",
+   "chapter": "六年级上册 第7单元 百分数的认识与应用（一）",
+   "grade": 6,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch005",
+   "name": "图形的奥秘",
+   "chapter": "四年级上册 第6单元 图形的奥秘",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch006",
+   "name": "我们生活的空间（二）",
+   "chapter": "四年级上册 第4单元 我们生活的空间（二）",
+   "grade": 4,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch007",
+   "name": "数学好玩（六上）",
+   "chapter": "六年级上册 综合与实践 数学好玩",
+   "grade": 6,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch008",
+   "name": "比的认识",
+   "chapter": "六年级上册 第5单元 比的认识",
+   "grade": 6,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch009",
+   "name": "分数的应用",
+   "chapter": "六年级上册 第4单元 分数的应用",
+   "grade": 6,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch010",
+   "name": "用字母表示（二）",
+   "chapter": "六年级上册 第3单元 用字母表示（二）",
+   "grade": 6,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch011",
+   "name": "分数除法",
+   "chapter": "六年级上册 第1单元 分数除法",
+   "grade": 6,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch012",
+   "name": "数据的表示和分析（三）",
+   "chapter": "六年级上册 第9单元 数据的表示和分析（三）",
+   "grade": 6,
+   "inScope": false
+  },
+  {
+   "id": "bs_ch013",
+   "name": "三年级上册数学期末总复习",
+   "chapter": "三年级上册数学期末总复习",
+   "grade": 3,
+   "inScope": false
   }
  ],
  "edges": [
@@ -2188,6 +2279,84 @@
    "prerequisiteId": "cnm_p083",
    "strength": "hard",
    "reason": "学习「鸽巢问题」需要先掌握相关基础。"
+  },
+  {
+   "topicId": "bs_ch001",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「认识更大的数」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch002",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「运算律」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch003",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「数学好玩（四上）」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch004",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「百分数的认识与应用」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch005",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「图形的奥秘」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch006",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「我们生活的空间（二）」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch007",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「数学好玩（六上）」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch008",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「比的认识」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch009",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「分数的应用」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch010",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「用字母表示（二）」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch011",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「分数除法」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch012",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「数据的表示和分析（三）」需要先掌握常见数量关系。"
+  },
+  {
+   "topicId": "bs_ch013",
+   "prerequisiteId": "cnm_p111",
+   "strength": "soft",
+   "reason": "学习「三年级上册数学期末总复习」需要先掌握常见数量关系。"
   }
  ]
 }
