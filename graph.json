@@ -895,62 +895,6 @@
    "inScope": false
   },
   {
-   "id": "cnm_051",
-   "name": "从不同方向看与立体图形的展开图",
-   "chapter": "七上 第六章 几何图形初步 6.1.1",
-   "grade": 7,
-   "inScope": false
-  },
-  {
-   "id": "cnm_053",
-   "name": "直线、射线、线段",
-   "chapter": "七上 第六章 几何图形初步 6.2.1",
-   "grade": 7,
-   "inScope": false
-  },
-  {
-   "id": "cnm_056",
-   "name": "角的概念与表示",
-   "chapter": "七上 第六章 几何图形初步 6.3.1",
-   "grade": 7,
-   "inScope": false
-  },
-  {
-   "id": "cnm_102",
-   "name": "全面调查与抽样调查",
-   "chapter": "七下 第十二章 数据的收集、整理与描述 12.1.1",
-   "grade": 7,
-   "inScope": false
-  },
-  {
-   "id": "cnm_106",
-   "name": "频数分布表与数据分组",
-   "chapter": "七下 第十二章 数据的收集、整理与描述 12.2.2",
-   "grade": 7,
-   "inScope": false
-  },
-  {
-   "id": "cnm_131",
-   "name": "轴对称图形与两个图形成轴对称",
-   "chapter": "八上 第十五章 轴对称 15.1",
-   "grade": 8,
-   "inScope": false
-  },
-  {
-   "id": "cnm_148",
-   "name": "完全平方公式",
-   "chapter": "八上 第十六章 整式的乘法 16.3",
-   "grade": 8,
-   "inScope": false
-  },
-  {
-   "id": "cnm_h230",
-   "name": "分类加法计数原理",
-   "chapter": "选必三 第六章 计数原理 6.1",
-   "grade": 14,
-   "inScope": false
-  },
-  {
    "id": "cnm_p286",
    "name": "圆的周长",
    "chapter": "六年级上册 第2单元 圆",
@@ -2252,30 +2196,6 @@
    "reason": "学习「扇形的认识」需要先掌握「锐角、直角和钝角」。"
   },
   {
-   "topicId": "cnm_102",
-   "prerequisiteId": "cnm_p085",
-   "strength": "hard",
-   "reason": "学习「全面调查与抽样调查」需要先会小学的「复式统计表」。小学已学数据收集与整理。"
-  },
-  {
-   "topicId": "cnm_106",
-   "prerequisiteId": "cnm_p085",
-   "strength": "hard",
-   "reason": "学习「频数分布表与数据分组」需要先会小学的「复式统计表」。对数据分组整理要以小学学过的统计表和统计图知识为基础。"
-  },
-  {
-   "topicId": "cnm_148",
-   "prerequisiteId": "cnm_p089",
-   "strength": "soft",
-   "reason": "学习「完全平方公式」需要先会小学的「长方形和正方形的面积」。完全平方公式可以用小学学过的正方形和长方形面积图形来直观解释。"
-  },
-  {
-   "topicId": "cnm_h230",
-   "prerequisiteId": "cnm_p095",
-   "strength": "hard",
-   "reason": "分类加法是小学里简单搭配继续发展后的计数原理。"
-  },
-  {
    "topicId": "cnm_p217",
    "prerequisiteId": "cnm_p034",
    "strength": "hard",
@@ -2436,30 +2356,6 @@
    "prerequisiteId": "cnm_p229",
    "strength": "soft",
    "reason": "学习「长方形和正方形的特征」需要先掌握「多边形的认识」。"
-  },
-  {
-   "topicId": "cnm_056",
-   "prerequisiteId": "cnm_p225",
-   "strength": "hard",
-   "reason": "学习「角的概念与表示」需要先掌握「角的认识」。"
-  },
-  {
-   "topicId": "cnm_053",
-   "prerequisiteId": "cnm_p099",
-   "strength": "hard",
-   "reason": "学习「直线、射线、线段」需要先掌握「线段、直线和射线」。"
-  },
-  {
-   "topicId": "cnm_051",
-   "prerequisiteId": "cnm_p222",
-   "strength": "soft",
-   "reason": "学习「从不同方向看与立体图形的展开图」需要先掌握「长方体纸盒的展开图」。"
-  },
-  {
-   "topicId": "cnm_131",
-   "prerequisiteId": "cnm_p228",
-   "strength": "soft",
-   "reason": "学习「轴对称图形与两个图形成轴对称」需要先掌握「生活中的运动现象」。"
   },
   {
    "topicId": "cnm_p234",
